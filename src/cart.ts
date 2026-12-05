@@ -13,3 +13,4 @@ export function total(lines: Line[]): number {
 export function receipt(lines: Line[]): string {
   return lines.map((l) => `${l.sku} x${l.qty} ${price(l.cents * l.qty)}`).join("\n") + `\nTOTAL ${price(total(lines))}`;
 }
+// Guard test 2026-12-05: this line was written in Conetic.
